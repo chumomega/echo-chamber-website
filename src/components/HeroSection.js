@@ -108,7 +108,10 @@ const HeroSection = () => {
       >
         <Button
           variant="contained"
-          onClick={() => window.open(CHROME_EXT_URL, '_blank')}
+          component="a"
+          href={CHROME_EXT_URL}
+          target="_blank"
+          rel="noopener noreferrer"
           sx={{
             ...storeButtonBase,
             bgcolor: '#014397',
@@ -122,7 +125,10 @@ const HeroSection = () => {
 
         <Button
           variant="contained"
-          onClick={() => window.open(APP_STORE_URL, '_blank')}
+          component="a"
+          href={APP_STORE_URL}
+          target="_blank"
+          rel="noopener noreferrer"
           sx={{
             ...storeButtonBase,
             bgcolor: '#000',
