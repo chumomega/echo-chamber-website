@@ -2,7 +2,6 @@ import HeroSection from './HeroSection';
 import VideoSection from './VideoSection';
 import FeatureOverview from './FeatureOverview';
 // import Testimonials from './Testimonials';
-import IOSSection from './IOSSection';
 import PremiumCTA from './PremiumCTA';
 import { CssBaseline, Divider, Box } from '@mui/material';
 
@@ -19,10 +18,6 @@ function LandingPage() {
         <Divider sx={{ width: '50%', borderColor: '#ccc' }} />
       </Box>
       <FeatureOverview />
-      <Box sx={{ display: 'flex', justifyContent: 'center', my: 4 }}>
-        <Divider sx={{ width: '50%', borderColor: '#ccc' }} />
-      </Box>
-      <IOSSection />
       <Box sx={{ display: 'flex', justifyContent: 'center', my: 4 }}>
         <Divider sx={{ width: '50%', borderColor: '#ccc' }} />
       </Box>
