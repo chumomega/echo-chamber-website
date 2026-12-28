@@ -14,9 +14,19 @@ const Footer = () => {
         >
           <Typography variant="body2" sx={{ color: '#fff' }}>
             &copy; {new Date().getFullYear()} Echo Chamber &middot; A product of{' '}
-            <Box component="span" sx={{ color: '#f2a1c4', fontWeight: 600 }}>
-              Okoro Tech Consulting
-            </Box>
+            <Link
+              href="https://www.okorotechconsulting.com"
+              target="_blank"
+              rel="noopener"
+              sx={{
+                color: '#f2a1c4',
+                fontWeight: 600,
+                textDecoration: 'none',
+                '&:hover': { textDecoration: 'underline' },
+              }}
+            >
+              Okoro Tech Consulting LLC
+            </Link>
           </Typography>
           <Stack direction="row" spacing={3}>
             <Link
