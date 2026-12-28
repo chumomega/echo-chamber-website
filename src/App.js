@@ -8,7 +8,6 @@ import Products from './components/Products'
 import RegisterScreen from './components/RegisterScreen'
 import PrivacyPolicy from './components/PrivacyPolicy'
 import SupportPage from './components/SupportPage'
-import IOSPage from './components/IOSPage'
 import Footer from './components/Footer'
 import NotFound from './components/NotFound';
 import { useEffect } from 'react';
@@ -70,7 +69,6 @@ function App() {
           <Route path="/profile" element={<Profile />} />
           <Route path="/privacy" element={<PrivacyPolicy />} />
           <Route path="/support" element={<SupportPage />} />
-          <Route path="/ios" element={<IOSPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Box>
