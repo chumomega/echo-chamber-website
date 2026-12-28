@@ -2,8 +2,8 @@ import React from 'react';
 import { Box, Container, Typography, Button, Paper } from '@mui/material';
 import Grid2 from '@mui/material/Grid2';
 
-const CHROME_EXT_URL =
-  'https://chromewebstore.google.com/detail/echo-chamber/ihleleinncbgegegpiegibkbfbggncah?authuser=1&hl=en';
+const APP_STORE_URL =
+  'https://apps.apple.com/us/app/echochamber-break-the-bubble/id6753664425';
 
 const bullets = [
   {
@@ -32,7 +32,7 @@ const IOSSection = () => {
             variant="overline"
             sx={{ color: '#014397', letterSpacing: '0.1em' }}
           >
-            Coming to iPhone
+            Now on iPhone
           </Typography>
           <Typography
             variant="h3"
@@ -46,8 +46,8 @@ const IOSSection = () => {
             color="text.secondary"
             sx={{ maxWidth: 640, mx: 'auto' }}
           >
-            Launching soon on the App Store. Spot biased echo chambers on
-            YouTube, Reddit, and X — right from your phone.
+            Spot biased echo chambers on YouTube, Reddit, and X — right from
+            your phone.
           </Typography>
         </Box>
 
@@ -77,9 +77,10 @@ const IOSSection = () => {
           <Button
             variant="contained"
             color="primary"
-            onClick={() => window.open(CHROME_EXT_URL, '_blank')}
+            size="large"
+            onClick={() => window.open(APP_STORE_URL, '_blank')}
           >
-            Use the Chrome extension meanwhile
+            Download on the App Store
           </Button>
         </Box>
       </Container>
