@@ -15,7 +15,7 @@ const Footer = () => {
           <Typography variant="body2" sx={{ color: '#fff' }}>
             &copy; {new Date().getFullYear()} Echo Chamber &middot; A product of{' '}
             <Link
-              href="https://www.okorotechconsulting.com"
+              href="https://okorotechconsulting.com"
               target="_blank"
               rel="noopener"
               sx={{
